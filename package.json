@@ -12,7 +12,7 @@
         "@sentry/vue": "^11.22.0",
         "android-fastboot": "^1.0.7",
         "core-js": "^3.6.5",
-        "vue": "^2.6.11",
+        "vue": "^3.0.0",
         "vuetify": "^4.3.5"
     },
     "devDependencies": {
